@@ -1,6 +1,6 @@
 # Modelagem e Implementação de Banco de Dados — Sistema de Supermercado
 
-Projeto acadêmico de banco de dados relacional para gestão de um supermercado, desenvolvido durante o curso Técnico em Desenvolvimento de Sistemas (ETEC).
+Projeto acadêmico de banco de dados relacional para gestão de um supermercado, desenvolvido durante o curso de Análise e Desenvolvimento de Sistemas.
 
 O projeto cobre todo o ciclo de modelagem de dados — do conceitual ao físico — incluindo criação do schema em MySQL, inserção de dados de exemplo e queries de consulta.
 
